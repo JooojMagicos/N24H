@@ -6,10 +6,10 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 from django.core.files.base import ContentFile
 
-os.environ.setdefault("DJANGO_SETTINGS_MODULE", "N24H.settings")  # AJUSTE
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "N24H.settings")  # jokes on you professor, eu carreguei os dados antes de vc pedir HA HA
 django.setup()
 
-from N24H2026.models import Categoria, Carro, Piloto, Equipe  # AJUSTE
+from N24H2026.models import Categoria, Carro, Piloto, Equipe  
 
 BASE = "https://www.24h-rennen.de"
 URL = f"{BASE}/en/participants/"
